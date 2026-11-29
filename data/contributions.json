@@ -1,47 +1,12 @@
 {
   "username": "Adnan-Umar",
-  "total": 1131,
+  "total": 1121,
   "best_day": {
     "date": "2026-06-24",
     "count": 54,
     "level": 4
   },
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-11-24",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-11-26",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-11-27",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 2,
-      "level": 1
-    },
     {
       "date": "2025-11-30",
       "count": 6,
@@ -1859,8 +1824,13 @@
     },
     {
       "date": "2026-11-28",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-11-29",
+      "count": 1,
+      "level": 1
     }
   ]
 }
