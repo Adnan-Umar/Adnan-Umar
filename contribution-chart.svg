@@ -161,7 +161,9 @@
 <animate attributeName="y" values="190;158.0" dur="0.5s" fill="freeze" begin="0.52s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.52s"/>
 </rect>
-<rect x="742" y="190.0" width="25" height="0.0" rx="2" fill="url(#barGrad)" opacity="0">
+<rect x="742" y="158.0" width="25" height="32.0" rx="2" fill="url(#barGrad)" opacity="0">
+<animate attributeName="height" values="0;32.0" dur="0.5s" fill="freeze" begin="0.54s"/>
+<animate attributeName="y" values="190;158.0" dur="0.5s" fill="freeze" begin="0.54s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.54s"/>
 </rect>
 <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#8b949e" text-anchor="middle">
@@ -176,5 +178,5 @@
   <text x="676.5" y="202">Dec 13</text>
   <text x="754.5" y="202">Dec 16</text>
 </g>
-<text x="40" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#8b949e">36 contributions in the last 28 days</text>
+<text x="40" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#8b949e">37 contributions in the last 28 days</text>
 </svg>
