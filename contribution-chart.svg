@@ -30,9 +30,9 @@
   <line x1="40" y1="70.0" x2="780" y2="70.0" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
   <text x="34" y="33.0">8</text>
 </g>
-<rect x="40" y="170.0" width="25" height="20.0" rx="2" fill="url(#barGrad)" opacity="0">
-<animate attributeName="height" values="0;20.0" dur="0.5s" fill="freeze" begin="0.0s"/>
-<animate attributeName="y" values="190;170.0" dur="0.5s" fill="freeze" begin="0.0s"/>
+<rect x="40" y="150.0" width="25" height="40.0" rx="2" fill="url(#barGrad)" opacity="0">
+<animate attributeName="height" values="0;40.0" dur="0.5s" fill="freeze" begin="0.0s"/>
+<animate attributeName="y" values="190;150.0" dur="0.5s" fill="freeze" begin="0.0s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.0s"/>
 </rect>
 <rect x="66" y="150.0" width="25" height="40.0" rx="2" fill="url(#barGrad)" opacity="0">
@@ -40,27 +40,27 @@
 <animate attributeName="y" values="190;150.0" dur="0.5s" fill="freeze" begin="0.02s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.02s"/>
 </rect>
-<rect x="92" y="150.0" width="25" height="40.0" rx="2" fill="url(#barGrad)" opacity="0">
-<animate attributeName="height" values="0;40.0" dur="0.5s" fill="freeze" begin="0.04s"/>
-<animate attributeName="y" values="190;150.0" dur="0.5s" fill="freeze" begin="0.04s"/>
+<rect x="92" y="170.0" width="25" height="20.0" rx="2" fill="url(#barGrad)" opacity="0">
+<animate attributeName="height" values="0;20.0" dur="0.5s" fill="freeze" begin="0.04s"/>
+<animate attributeName="y" values="190;170.0" dur="0.5s" fill="freeze" begin="0.04s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.04s"/>
 </rect>
-<rect x="118" y="170.0" width="25" height="20.0" rx="2" fill="url(#barGrad)" opacity="0">
-<animate attributeName="height" values="0;20.0" dur="0.5s" fill="freeze" begin="0.06s"/>
-<animate attributeName="y" values="190;170.0" dur="0.5s" fill="freeze" begin="0.06s"/>
+<rect x="118" y="150.0" width="25" height="40.0" rx="2" fill="url(#barGrad)" opacity="0">
+<animate attributeName="height" values="0;40.0" dur="0.5s" fill="freeze" begin="0.06s"/>
+<animate attributeName="y" values="190;150.0" dur="0.5s" fill="freeze" begin="0.06s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.06s"/>
 </rect>
-<rect x="144" y="150.0" width="25" height="40.0" rx="2" fill="url(#barGrad)" opacity="0">
-<animate attributeName="height" values="0;40.0" dur="0.5s" fill="freeze" begin="0.08s"/>
-<animate attributeName="y" values="190;150.0" dur="0.5s" fill="freeze" begin="0.08s"/>
+<rect x="144" y="170.0" width="25" height="20.0" rx="2" fill="url(#barGrad)" opacity="0">
+<animate attributeName="height" values="0;20.0" dur="0.5s" fill="freeze" begin="0.08s"/>
+<animate attributeName="y" values="190;170.0" dur="0.5s" fill="freeze" begin="0.08s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.08s"/>
 </rect>
-<rect x="170" y="170.0" width="25" height="20.0" rx="2" fill="url(#barGrad)" opacity="0">
-<animate attributeName="height" values="0;20.0" dur="0.5s" fill="freeze" begin="0.1s"/>
-<animate attributeName="y" values="190;170.0" dur="0.5s" fill="freeze" begin="0.1s"/>
+<rect x="170" y="190.0" width="25" height="0.0" rx="2" fill="url(#barGrad)" opacity="0">
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.1s"/>
 </rect>
-<rect x="196" y="190.0" width="25" height="0.0" rx="2" fill="url(#barGrad)" opacity="0">
+<rect x="196" y="170.0" width="25" height="20.0" rx="2" fill="url(#barGrad)" opacity="0">
+<animate attributeName="height" values="0;20.0" dur="0.5s" fill="freeze" begin="0.12s"/>
+<animate attributeName="y" values="190;170.0" dur="0.5s" fill="freeze" begin="0.12s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.12s"/>
 </rect>
 <rect x="222" y="170.0" width="25" height="20.0" rx="2" fill="url(#barGrad)" opacity="0">
@@ -118,22 +118,22 @@
 <animate attributeName="y" values="190;170.0" dur="0.5s" fill="freeze" begin="0.34s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.34s"/>
 </rect>
-<rect x="508" y="170.0" width="25" height="20.0" rx="2" fill="url(#barGrad)" opacity="0">
-<animate attributeName="height" values="0;20.0" dur="0.5s" fill="freeze" begin="0.36s"/>
-<animate attributeName="y" values="190;170.0" dur="0.5s" fill="freeze" begin="0.36s"/>
+<rect x="508" y="190.0" width="25" height="0.0" rx="2" fill="url(#barGrad)" opacity="0">
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.36s"/>
 </rect>
-<rect x="534" y="190.0" width="25" height="0.0" rx="2" fill="url(#barGrad)" opacity="0">
+<rect x="534" y="170.0" width="25" height="20.0" rx="2" fill="url(#barGrad)" opacity="0">
+<animate attributeName="height" values="0;20.0" dur="0.5s" fill="freeze" begin="0.38s"/>
+<animate attributeName="y" values="190;170.0" dur="0.5s" fill="freeze" begin="0.38s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.38s"/>
 </rect>
-<rect x="560" y="170.0" width="25" height="20.0" rx="2" fill="url(#barGrad)" opacity="0">
-<animate attributeName="height" values="0;20.0" dur="0.5s" fill="freeze" begin="0.4s"/>
-<animate attributeName="y" values="190;170.0" dur="0.5s" fill="freeze" begin="0.4s"/>
+<rect x="560" y="150.0" width="25" height="40.0" rx="2" fill="url(#barGrad)" opacity="0">
+<animate attributeName="height" values="0;40.0" dur="0.5s" fill="freeze" begin="0.4s"/>
+<animate attributeName="y" values="190;150.0" dur="0.5s" fill="freeze" begin="0.4s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.4s"/>
 </rect>
-<rect x="586" y="150.0" width="25" height="40.0" rx="2" fill="url(#barGrad)" opacity="0">
-<animate attributeName="height" values="0;40.0" dur="0.5s" fill="freeze" begin="0.42s"/>
-<animate attributeName="y" values="190;150.0" dur="0.5s" fill="freeze" begin="0.42s"/>
+<rect x="586" y="170.0" width="25" height="20.0" rx="2" fill="url(#barGrad)" opacity="0">
+<animate attributeName="height" values="0;20.0" dur="0.5s" fill="freeze" begin="0.42s"/>
+<animate attributeName="y" values="190;170.0" dur="0.5s" fill="freeze" begin="0.42s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.42s"/>
 </rect>
 <rect x="612" y="170.0" width="25" height="20.0" rx="2" fill="url(#barGrad)" opacity="0">
@@ -151,32 +151,30 @@
 <animate attributeName="y" values="190;170.0" dur="0.5s" fill="freeze" begin="0.48s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.48s"/>
 </rect>
-<rect x="690" y="170.0" width="25" height="20.0" rx="2" fill="url(#barGrad)" opacity="0">
-<animate attributeName="height" values="0;20.0" dur="0.5s" fill="freeze" begin="0.5s"/>
-<animate attributeName="y" values="190;170.0" dur="0.5s" fill="freeze" begin="0.5s"/>
+<rect x="690" y="30.0" width="25" height="160.0" rx="2" fill="url(#barGrad)" opacity="0">
+<animate attributeName="height" values="0;160.0" dur="0.5s" fill="freeze" begin="0.5s"/>
+<animate attributeName="y" values="190;30.0" dur="0.5s" fill="freeze" begin="0.5s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.5s"/>
 </rect>
-<rect x="716" y="30.0" width="25" height="160.0" rx="2" fill="url(#barGrad)" opacity="0">
-<animate attributeName="height" values="0;160.0" dur="0.5s" fill="freeze" begin="0.52s"/>
-<animate attributeName="y" values="190;30.0" dur="0.5s" fill="freeze" begin="0.52s"/>
+<rect x="716" y="130.0" width="25" height="60.0" rx="2" fill="url(#barGrad)" opacity="0">
+<animate attributeName="height" values="0;60.0" dur="0.5s" fill="freeze" begin="0.52s"/>
+<animate attributeName="y" values="190;130.0" dur="0.5s" fill="freeze" begin="0.52s"/>
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.52s"/>
 </rect>
-<rect x="742" y="150.0" width="25" height="40.0" rx="2" fill="url(#barGrad)" opacity="0">
-<animate attributeName="height" values="0;40.0" dur="0.5s" fill="freeze" begin="0.54s"/>
-<animate attributeName="y" values="190;150.0" dur="0.5s" fill="freeze" begin="0.54s"/>
+<rect x="742" y="190.0" width="25" height="0.0" rx="2" fill="url(#barGrad)" opacity="0">
 <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.54s"/>
 </rect>
 <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#8b949e" text-anchor="middle">
-  <text x="52.5" y="202">Nov 25</text>
-  <text x="130.5" y="202">Nov 28</text>
-  <text x="208.5" y="202">Dec 01</text>
-  <text x="286.5" y="202">Dec 04</text>
-  <text x="364.5" y="202">Dec 07</text>
-  <text x="442.5" y="202">Dec 10</text>
-  <text x="520.5" y="202">Dec 13</text>
-  <text x="598.5" y="202">Dec 16</text>
-  <text x="676.5" y="202">Dec 19</text>
-  <text x="754.5" y="202">Dec 22</text>
+  <text x="52.5" y="202">Nov 26</text>
+  <text x="130.5" y="202">Nov 29</text>
+  <text x="208.5" y="202">Dec 02</text>
+  <text x="286.5" y="202">Dec 05</text>
+  <text x="364.5" y="202">Dec 08</text>
+  <text x="442.5" y="202">Dec 11</text>
+  <text x="520.5" y="202">Dec 14</text>
+  <text x="598.5" y="202">Dec 17</text>
+  <text x="676.5" y="202">Dec 20</text>
+  <text x="754.5" y="202">Dec 23</text>
 </g>
 <text x="40" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#8b949e">38 contributions in the last 28 days</text>
 </svg>
